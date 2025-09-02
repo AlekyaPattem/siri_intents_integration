@@ -39,14 +39,37 @@
 		C545CC852E5DBB9D0001DA7A /* SubzilloIntents.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.extensionkit-extension"; includeInIndex = 0; path = SubzilloIntents.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		C545CC682E5DBA680001DA7A /* Exceptions for "sampleVoiceSiri" folder in "sampleVoiceSiri" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = C545CC552E5DBA660001DA7A /* sampleVoiceSiri */;
+		};
+		C545CC922E5DBB9D0001DA7A /* Exceptions for "SubzilloIntents" folder in "SubzilloIntents" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = C545CC842E5DBB9D0001DA7A /* SubzilloIntents */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		C545CC582E5DBA660001DA7A /* sampleVoiceSiri */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C545CC682E5DBA680001DA7A /* Exceptions for "sampleVoiceSiri" folder in "sampleVoiceSiri" target */,
+			);
 			path = sampleVoiceSiri;
 			sourceTree = "<group>";
 		};
 		C545CC862E5DBB9D0001DA7A /* SubzilloIntents */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C545CC922E5DBB9D0001DA7A /* Exceptions for "SubzilloIntents" folder in "SubzilloIntents" target */,
+			);
 			path = SubzilloIntents;
 			sourceTree = "<group>";
 		};
